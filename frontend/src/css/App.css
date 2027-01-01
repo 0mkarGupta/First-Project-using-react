@@ -1,8 +1,44 @@
-.main-content {
-  flex: 1;
-  padding: 2rem;
-  box-sizing: border-box;
+#root {
   width: 100%;
+  min-height: 100vh;
+  margin: 0;
+  padding: 0;
+}
+
+main {
+  width: 100%;
+  min-height: calc(100vh - 80px);
+  background-color: var(--bg-primary);
+}
+
+/* Loading State */
+
+.loading {
   display: flex;
-  flex-direction: column;
+  justify-content: center;
+  align-items: center;
+
+  min-height: 40vh;
+
+  font-size: 18px;
+  font-weight: 600;
+
+  color: var(--text-secondary);
+}
+
+/* Error Message */
+
+.error-message {
+  max-width: 600px;
+  margin: 30px auto;
+  padding: 16px 24px;
+
+  background: rgba(255, 71, 87, 0.1);
+
+  border: 1px solid rgba(255, 71, 87, 0.25);
+  border-radius: var(--radius-md);
+
+  color: var(--accent);
+  text-align: center;
+  font-weight: 500;
 }
