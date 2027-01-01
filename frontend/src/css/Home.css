@@ -61,3 +61,29 @@
   width: 100%;
   box-sizing: border-box;
 }
+
+.home {
+  width: 100%;
+  padding: 20px 5%;
+  box-sizing: border-box;
+}
+
+.movies-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fill, minmax(210px, 1fr));
+  gap: 28px 20px;
+  width: 100%;
+  padding: 20px 0;
+  box-sizing: border-box;
+}
+
+@media (max-width: 600px) {
+  .movies-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr));
+    gap: 18px 12px;
+  }
+
+  .home {
+    padding: 15px;
+  }
+}
